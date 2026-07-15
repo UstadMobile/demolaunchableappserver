@@ -1,0 +1,13 @@
+[versions]
+kotlin = "2.4.0"
+logback = "1.5.35"
+openeel = "1.0.34a"
+
+[libraries]
+logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+openeel-opds = { module = "org.openeel.app:respect-lib-opds-model", version.ref = "openeel" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
